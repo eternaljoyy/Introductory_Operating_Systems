@@ -23,6 +23,7 @@ if __name__ == "__main__":
     firstProcess = multiprocessing.Process(target=say_hi, name="First Process")
 
     # Starts the child process, executing the target function say_hi
+    # python launches the child process firstProcess
     firstProcess.start()
 
     # make the parent process wait for the child to finish executing
